@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/0035-search-insert-position) |
+| [0066-plus-one](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/0066-plus-one) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2256-minimum-average-difference](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2256-minimum-average-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/0066-plus-one) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Hash Table
