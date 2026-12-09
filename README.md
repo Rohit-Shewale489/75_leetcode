@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/0066-plus-one) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2256-minimum-average-difference](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0856-score-of-parentheses](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/0856-score-of-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2301-match-substring-after-replacement](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2301-match-substring-after-replacement) |
 ## Stack
 |  |
 | ------- |
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [2301-match-substring-after-replacement](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2301-match-substring-after-replacement) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Sliding Window
 |  |
@@ -108,4 +111,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2256-minimum-average-difference) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
