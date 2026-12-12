@@ -1,3 +1,4 @@
+
 import java.util.Arrays;
 
 class Solution {
@@ -7,28 +8,33 @@ class Solution {
 
         Arrays.sort(nums);
 
-        long maxAbs1 = 0;
-        long maxAbs2 = 0;
+        // Find two largest absolute values
+        long first = 0;
+        long second = 0;
 
         for (int num : nums) {
             long val = Math.abs((long) num);
 
-            if (val >= maxAbs1) {
-                maxAbs2 = maxAbs1;
-                maxAbs1 = val;
-            } else if (val > maxAbs2) {
-                maxAbs2 = val;
+            if (val >= first) {
+                second = first;
+                first = val;
+            } else if (val > second) {
+                second = val;
             }
         }
 
-        long ans = 100000L * maxAbs1 * maxAbs2;
+        // Replace one element with +100000 or -100000
+        long ans = 100000L * first * second;
 
+        // Check original maximum product (n >= 4)
         if (n >= 4) {
-            long case1 = (long) nums[n - 1] * nums[n - 2] * nums[n - 3];
+            long a = (long) nums[n - 1]
+                   * nums[n - 2] * nums[n - 3];
 
-            long case2 = (long) nums[0] * nums[1] * nums[n - 1];
+            long b = (long) nums[0]
+                   * nums[1] * nums[n - 1];
 
-            ans = Math.max(ans, Math.max(case1, case2));
+            ans = Math.max(ans, Math.max(a, b));
         }
 
         return ans;
