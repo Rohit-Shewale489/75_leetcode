@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2778-sum-of-squares-of-special-elements](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Simulation
 |  |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/0011-container-with-most-water) |
 | [0678-valid-parenthesis-string](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/0678-valid-parenthesis-string) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -88,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0066-plus-one](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/0066-plus-one) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Hash Table
 |  |
@@ -107,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/0015-3sum) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
 |  |
 | ------- |
