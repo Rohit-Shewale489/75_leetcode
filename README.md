@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/0066-plus-one) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/0678-valid-parenthesis-string) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Backtracking
 |  |
@@ -120,4 +122,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2301-match-substring-after-replacement) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
