@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/0066-plus-one) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1992-find-all-groups-of-farmland](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2301-match-substring-after-replacement) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/0301-remove-invalid-parentheses) |
+| [1992-find-all-groups-of-farmland](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Enumeration
 |  |
 | ------- |
@@ -125,5 +127,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
