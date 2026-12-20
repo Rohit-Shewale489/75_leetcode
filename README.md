@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1992-find-all-groups-of-farmland](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2104-sum-of-subarray-ranges](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0856-score-of-parentheses](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/0856-score-of-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2104-sum-of-subarray-ranges](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -133,4 +135,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/1992-find-all-groups-of-farmland) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Rohit-Shewale489/75_leetcode/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
